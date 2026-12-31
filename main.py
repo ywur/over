@@ -41,7 +41,7 @@ class SentinelaServer:
         self.global_limits = self.config.get("global_limits", {})
         server_config = self.config.get("server", {})
         self.c2_name = server_config.get("name", "CloudflareNet")
-        self.host = server_config.get("host", "0.0.0.0")
+        self.host = server_config.get("host", "172.16.0.2")
         self.port = int(server_config.get("port", 1337))
         
         self.clients = {}
